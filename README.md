@@ -1,9 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:7c3aed&height=220&section=header&text=V%20VISHAL&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:7c3aed&height=200&section=header&text=Hi,%20I'm%20V%20Vishal%20👋&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%C2%B7+Agentic+AI+Systems;ML+Reliability+%26+Fault-Tolerant+Frameworks;Full-Stack+FastAPI+%2B+React+%2B+Next.js;Creator+of+AegisAgent+%26+IntelliGen" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Engineer;Backend+%26+REST+API+Developer;React+%2B+Next.js+%2B+FastAPI;Building+Scalable+Web+Apps+%26+Systems" alt="Typing SVG" />
   </a>
+
+  <p align="center">
+    <a href="https://komarev.com/ghpvc/?username=vizhxl&color=00e5ff&style=flat-square&label=Profile+Views"><img src="https://komarev.com/ghpvc/?username=vizhxl&color=00e5ff&style=flat-square&label=Profile+Views" alt="Profile Views" /></a>
+  </p>
 
   <p align="center">
     📍 <b>Puducherry, India</b> &nbsp;|&nbsp; 
@@ -13,115 +17,85 @@
 
   <p align="center">
     <a href="https://github.com/vizhxl"><img src="https://img.shields.io/badge/GitHub-vizhxl-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-    <a href="mailto:vizhxl@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="mailto:vizhxl@gmail.com"><img src="https://img.shields.io/badge/Gmail-vizhxl%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
     <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   </p>
 </div>
 
 ---
 
-## ⚡ Executive Summary
+### 🌟 About Me
 
-AI/ML Engineer and Full-Stack Developer specializing in **Agentic AI systems, machine learning reliability, and high-performance REST microservices**. Experienced in engineering fault-tolerant agent frameworks (Isolation Forest anomaly detection, LangGraph state-machines, RAG incident retrieval), self-hosted LLM document pipelines (FastAPI, LM Studio, Phi-3 Mini), and scalable backend architectures (PostgreSQL, Supabase, JWT Auth).
+- 💻 **Full Stack Software Engineer** specializing in building modern web applications, high-throughput backend APIs, and scalable system architectures.
+- 🎓 **Final Year Computer Science Student** at **Hindustan Institute of Technology and Science** (2022 – 2026), Chennai.
+- 💼 **Ex-Software Engineering Intern** at **Vortex Engineering** (Jun 2024 – Jul 2024), developing backend API microservices and optimizing database queries.
+- 🚀 **Focus Areas**: React, Next.js, TypeScript, FastAPI, PostgreSQL, Supabase, and AI System Integration.
+- 📬 **Open to**: Full-time Software Engineering roles, internship opportunities, and technical collaborations.
 
 ---
 
-## 🚀 Currently Building
+### 🛠️ Tech Stack & Skills
 
-### 🟢 **[AegisAgent](https://github.com/vizhxl)** `2026 – Present` `ACTIVE BUILD`
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,nextjs,tailwind,fastapi,postgres,supabase,docker,git,github&theme=dark" alt="My Tech Stack" />
+  </a>
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+#### 🟢 **[AegisAgent](https://github.com/vizhxl)** *(2026 – Present · Active)*
 > **ML-Assisted Autonomous AI Agent Reliability & Failure Prediction Framework**
+- Inline state-machine gatekeeper intercepting autonomous AI agent actions via **LangGraph**.
+- Features real-time **Isolation Forest** anomaly detection, **Random Forest** pre-execution risk scoring (up to 0.91), state checkpoints, compensating rollbacks, and a vector **RAG incident store**.
+- ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-FF6F00?style=flat&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-- **The Problem**: Autonomous AI agents executing multi-step tool calls can crash, enter infinite loops, or mutate enterprise databases upon failure.
-- **The Solution**: AegisAgent acts as an inline state-machine gatekeeper between autonomous agents and enterprise APIs.
-- **ML Anomaly Detection**: Trains an **Isolation Forest** classifier on execution telemetry to detect abnormal tool usage (excessive retries, anomalous payloads) and a **Random Forest** model predicting failure risk scores up to **0.91 pre-execution**.
-- **State Recovery & Rollback**: Automatically checkpoints agent state using **LangGraph** to trigger compensating rollback routines or safe state restoration.
-- **RAG Incident Grounding**: Embeds and retrieves past execution failure logs from a vector store, delivering grounded LLM recommendations (*e.g., "3 similar order failures found: 2 resolved via rollback, 1 via retry"*).
+#### 🤖 **[IntelliGen](https://github.com/vizhxl)** *(2026)*
+> **Privacy-Preserving AI Content Generation & Document Processing Platform**
+- High-performance zero-cloud-exposure document processing platform using local LLM inference (**LM Studio + Phi-3 Mini**).
+- Engineered modular FastAPI REST APIs for prompt orchestration, document parsing, and response streaming.
+- ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 
-**Tech Stack**: `Python` · `FastAPI` · `LangGraph` · `Isolation Forest` · `Random Forest` · `PostgreSQL` · `Supabase` · `Next.js` · `RAG`
-
----
-
-## 💻 Featured Works
-
-<details open>
-<summary><b>🤖 IntelliGen — Privacy-Preserving AI Content Generation Platform (2026)</b></summary>
-
-- **Overview**: Architected a privacy-first AI platform that extracts structured content and synthesizes responses from complex PDF/TXT documents without routing data to external cloud APIs.
-- **Zero Cloud Exposure**: Runs local LLM inference via **LM Studio** with **Phi-3 Mini** models.
-- **Async Backend**: Built high-speed document chunking pipelines and REST endpoints in **FastAPI**.
-- **Selective Web Verification**: Integrated an optional web-search sidecar to validate model responses against real-time references.
-- **Tech Stack**: `React` · `TypeScript` · `FastAPI` · `Python` · `LM Studio` · `Phi-3 Mini` · `Tailwind CSS`
-
-</details>
-
-<details open>
-<summary><b>🏎️ Prada Rentals — Full-Stack Vehicle Reservation System (2025)</b></summary>
-
-- **Overview**: Engineered a scalable vehicle rental platform for fleet management, user bookings, authentication, and rental operations.
-- **Robust Architecture**: Modular FastAPI backend with **JWT session security**, role-based access control (RBAC), and strict **Pydantic schema validation**.
-- **Transactional Database**: Relational schema design on **PostgreSQL & Supabase** with index optimization and transaction isolation to prevent double-booking conflicts.
-- **Tech Stack**: `Python` · `FastAPI` · `SQL` · `PostgreSQL` · `Supabase` · `JWT Auth` · `REST APIs`
-
-</details>
+#### 🏎️ **[Prada Rentals](https://github.com/vizhxl)** *(2025)*
+> **Full-Stack Vehicle Rental & Fleet Management System**
+- Full-stack vehicle reservation system with modular FastAPI REST APIs, **JWT authentication**, role-based access control, and **Pydantic schema validation**.
+- Designed relational **PostgreSQL & Supabase** schemas with transactional isolation preventing double-booking conflicts.
+- ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 
 ---
 
-## 🛠️ Technology Stack & Expertise
+### 💼 Experience & Education
+
+- 💼 **Software Engineering Intern** — *Vortex Engineering* (Jun 2024 – Jul 2024)
+- 🎓 **B.Tech Computer Science General** — *Hindustan Institute of Technology & Science* (2022 – 2026)
+- 🏫 **Higher Secondary Education** — *Aklavya International School* (2017 – 2022)
+- 🏆 **Certifications**: HackerRank SQL (Advanced) & GUVI Python Programming
+
+---
+
+### 📊 GitHub Stats & Contributions
 
 <div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vizhxl&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vizhxl&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+</div>
 
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **Core Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white"/> |
-| **Backend & Microservices** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/REST_APIs-0055DA?style=flat-square&logo=postman&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/> |
-| **Frontend Engineering** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> |
-| **AI / ML & Agents** | <img src="https://img.shields.io/badge/LangGraph-FF6F00?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/LM_Studio-00E5FF?style=flat-square&logo=cpu&logoColor=black"/> |
-| **Databases & DevOps** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> |
-
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vizhxl&layout=compact&theme=tokyonight&hide_border=true" width="60%" />
 </div>
 
 ---
 
-## 💼 Work Experience
+### 🐍 GitHub Contribution Snake Animation
 
-#### 🏢 **Software Engineering Intern** — [Vortex Engineering](https://en.wikipedia.org/wiki/Vortex_Engineering)
-*June 2024 – July 2024 · Chennai / Puducherry, India*
-- Assisted in backend API module development, database query optimization, and software testing workflows.
-- Collaborated with senior engineers to implement robust data models and resolve system bugs during production cycles.
-
----
-
-## 🎓 Education
-
-#### 🏫 **B.Tech in Computer Science General** — [Hindustan Institute of Technology & Science](https://hindustanuniv.ac.in/)
-*2022 – 2026 · Chennai, India*
-- Core coursework: Data Structures & Algorithms, Database Management Systems (DBMS), Operating Systems, Software Engineering, Artificial Intelligence & Machine Learning.
-
-#### 🏫 **Higher Secondary Education** — [Aklavya International School](https://www.schoolmykids.com/school/aklavya-international-school-thengaithittu-puducherry-pondicherry-puducherry-india-s10017229)
-*2017 – 2022 · Puducherry, India*
-
----
-
-## 🏆 Verified Certifications
-
-- 📜 **SQL (Advanced)** — *HackerRank* (Complex queries, joins, window functions, and schema optimization)
-- 📜 **Python Programming Certification** — *GUVI* (Data structures, OOP principles, and applied algorithms)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vizhxl&theme=transparent&hide_border=true&title_color=00E5FF&text_color=94A3B8&icon_color=00E5FF" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=vizhxl&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&text_color=94A3B8&icon_color=00E5FF" width="49%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vizhxl&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=94A3B8" width="60%" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vizhxl/vizhxl/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
+</p>
 
 ---
 
 <div align="center">
-  <sub>Designed & Developed with ❤️ by <b>V Vishal (vizhxl)</b> · <i>"Code. Debug. Automate. Optimize. Repeat!"</i></sub>
+  <sub>Designed & Built by <b>V Vishal (vizhxl)</b></sub>
 </div>
