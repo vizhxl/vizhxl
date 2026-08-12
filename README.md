@@ -1,5 +1,5 @@
 <h1 align="center">V VISHAL</h1>
-<h3 align="center">⚡ Full-Stack Software Developer ⚡</h3>
+<h3 align="center">Full-Stack Software Developer</h3>
 <p align="center">
   📍 <b>Puducherry, India</b> &nbsp;|&nbsp; 🎓 <b>B.Tech CSE @ Hindustan University</b> &nbsp;|&nbsp; 💼 <b>Ex-Software Engineering Intern @ Vortex Engineering</b>
 </p>
