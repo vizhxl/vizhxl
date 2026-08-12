@@ -1,7 +1,8 @@
-# V Vishal
-
-**Full Stack Software Engineer**  
-📍 Puducherry, India &nbsp;|&nbsp; 🎓 B.Tech CSE @ Hindustan University &nbsp;|&nbsp; 💼 Ex-Software Engineering Intern @ Vortex Engineering
+<h1 align="center">V VISHAL</h1>
+<h3 align="center">⚡ Full-Stack Software Developer ⚡</h3>
+<p align="center">
+  📍 <b>Puducherry, India</b> &nbsp;|&nbsp; 🎓 <b>B.Tech CSE @ Hindustan University</b> &nbsp;|&nbsp; 💼 <b>Ex-Software Engineering Intern @ Vortex Engineering</b>
+</p>
 
 ---
 
